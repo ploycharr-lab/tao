@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Police Nursing College | Dreamy Fairy Land 2026</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Prompt & Sriracha -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sriracha&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #0b091a;
+            color: #f1f1f7;
+            overflow-x: hidden;
+        }
+        .font-handwriting {
+            font-family: 'Sriracha', cursive;
+        }
+        /* Dreamy Fairy Land Gradient Backgrounds & Cards */
+        .fairy-bg {
+            background: radial-gradient(circle at top, #2e1a47 0%, #110c26 50%, #060410 100%);
+        }
+        .glass-card {
+            background: rgba(26, 21, 44, 0.65);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(112, 26, 117, 0.2);
+        }
+        .glass-card-light {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #fbcfe8 0%, #c084fc 50%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-btn {
+            background: linear-gradient(135deg, #a855f7 0%, #ec4899 50%, #f43f5e 100%);
+            box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gradient-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(236, 72, 153, 0.5);
+            filter: brightness(1.1);
+        }
+        /* Fairy magical floaters */
+        .floating-star {
+            animation: float-star 6s ease-in-out infinite;
+        }
+        @keyframes float-star {
+            0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); opacity: 0.6; }
+            50% { transform: translateY(-15px) rotate(180deg) scale(1.2); opacity: 1; }
+        }
+        /* Tinker Bell Floating Animation */
+        .floating-tinkerbell {
+            animation: float-tinkerbell 5s ease-in-out infinite;
+            filter: drop-shadow(0 0 15px rgba(253, 224, 71, 0.6));
+        }
+        @keyframes float-tinkerbell {
+            0%, 100% { transform: translateY(0px) rotate(-1deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+        /* Glowing magical text */
+        .glow-text {
+            text-shadow: 0 0 12px rgba(168, 85, 247, 0.6);
+        }
+        /* Sparkle blink effect */
+        .sparkle {
+            animation: sparkle-blink 2s infinite alternate;
+        }
+        @keyframes sparkle-blink {
+            0% { opacity: 0.3; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body class="fairy-bg antialiased selection:bg-purple-800 selection:text-purple-100">
+
+    <!-- Glowing Fairy Lights Background Decorations -->
+    <div class="absolute top-20 left-10 w-72 h-72 bg-purple-600/15 rounded-full filter blur-[100px] pointer-events-none"></div>
+    <div class="absolute top-1/3 right-10 w-96 h-96 bg-pink-600/10 rounded-full filter blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-20 left-1/4 w-80 h-80 bg-indigo-600/15 rounded-full filter blur-[100px] pointer-events-none"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-slate-950/65 backdrop-blur-md border-b border-purple-900/30 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-2xl filter drop-shadow-[0_0_8px_rgba(168,85,247,0.8)]">🧚‍♀️</span>
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-sm tracking-wider text-purple-200">POLICE NURSING</span>
+                    <span class="text-xs font-semibold text-pink-400 tracking-widest uppercase">COLLEGE - 2569</span>
+                </div>
+            </a>
+            <div class="hidden lg:flex space-x-8 text-xs font-semibold tracking-wide uppercase">
+                <a href="#welcome" class="text-purple-200 hover:text-pink-400 transition-colors">ยินดีต้อนรับ</a>
+                <a href="#details" class="text-purple-200 hover:text-pink-400 transition-colors">วันเวลา & สถานที่</a>
+                <a href="#menu" class="text-purple-200 hover:text-pink-400 transition-colors">เมนูโต๊ะจีน</a>
+                <a href="#schedule" class="text-purple-200 hover:text-pink-400 transition-colors">กำหนดการร่ายมนตร์</a>
+                <a href="#wishes" class="text-purple-200 hover:text-pink-400 transition-colors">บอร์ดฝากมนตรา</a>
+            </div>
+            <a href="#wishes" class="gradient-btn text-white text-xs px-5 py-2.5 rounded-full font-bold shadow-md uppercase tracking-wider">
+                บอร์ดฝากมนตรา
+            </a>
+        </div>
+    </nav>
+
+    <!-- Welcome & Hero Section -->
+    <section id="welcome" class="relative min-h-[90vh] flex items-center justify-center py-16 px-4">
+        
+        <!-- Tinker Bell Vector Graphic Background Element -->
+        <div class="absolute right-4 md:right-16 lg:right-28 top-20 md:top-24 w-44 md:w-80 lg:w-96 aspect-square pointer-events-none opacity-40 md:opacity-65 floating-tinkerbell z-0">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <!-- Tinker Bell Silhouette -->
+                <path d="M115,70 C114,64 117,54 113,48 C110,43 103,45 100,43 C96,41 94,36 90,38 C86,40 85,46 88,50 C80,48 76,54 75,59 C74,64 77,69 82,71 C80,75 79,81 83,84 C87,87 91,85 94,88 C97,91 95,96 99,98 C103,100 107,95 109,91 C112,93 118,91 119,86 C120,81 116,75 115,70 Z" fill="url(#tinkerGrad)" />
+                <path d="M99,98 C100,105 103,115 100,122 C97,129 88,135 83,142 C78,149 76,158 72,165 C68,172 61,178 58,185 C62,185 68,180 73,174 C78,168 83,160 88,154 C93,148 99,142 102,135 C105,128 106,118 108,111 L99,98 Z" fill="url(#tinkerGrad)" />
+                <!-- Pixie Wings -->
+                <path d="M109,75 C118,52 142,32 155,38 C168,44 165,74 140,88 C128,95 116,92 109,75 Z" fill="url(#wingGrad)" opacity="0.8" />
+                <path d="M105,82 C108,94 118,110 128,112 C138,114 144,102 135,90 C126,78 114,76 105,82 Z" fill="url(#wingGrad)" opacity="0.6" />
+                <!-- Magic Wand -->
+                <line x1="94" y1="88" x2="65" y2="70" stroke="#fef08a" stroke-width="2" />
+                <!-- Pixie Dust Sparks -->
+                <path d="M65,70 L61,65 L66,62 L70,67 Z" fill="#fef08a" />
+                <circle cx="58" cy="63" r="3" fill="#fef08a" class="sparkle" />
+                <circle cx="50" cy="68" r="1.5" fill="#fef08a" />
+                <circle cx="45" cy="55" r="2.5" fill="#fbcfe8" class="sparkle" style="animation-delay: 0.5s;" />
+                <circle cx="35" cy="60" r="1" fill="#fff" />
+                <circle cx="70" cy="50" r="2" fill="#fff" />
+                <!-- Pixie Dust Trail -->
+                <path d="M60,65 C40,55 20,70 10,90" stroke="url(#sparkleTrail)" stroke-width="1.5" stroke-dasharray="3,3" />
+                <path d="M65,70 C50,85 30,95 15,120" stroke="url(#sparkleTrail)" stroke-width="1.5" stroke-dasharray="2,4" />
+                
+                <defs>
+                    <linearGradient id="tinkerGrad" x1="75" y1="38" x2="119" y2="185">
+                        <stop offset="0%" stop-color="#fef08a" />
+                        <stop offset="50%" stop-color="#f472b6" />
+                        <stop offset="100%" stop-color="#c084fc" />
+                    </linearGradient>
+                    <linearGradient id="wingGrad" x1="109" y1="38" x2="165" y2="112">
+                        <stop offset="0%" stop-color="#fff" stop-opacity="0.8" />
+                        <stop offset="50%" stop-color="#a5f3fc" stop-opacity="0.5" />
+                        <stop offset="100%" stop-color="#c084fc" stop-opacity="0.1" />
+                    </linearGradient>
+                    <linearGradient id="sparkleTrail" x1="10" y1="50" x2="70" y2="120">
+                        <stop offset="0%" stop-color="#c084fc" stop-opacity="0" />
+                        <stop offset="100%" stop-color="#fef08a" stop-opacity="0.8" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <!-- Floating Fairy Sparkles -->
+        <div class="absolute top-1/4 left-1/4 text-purple-400/40 text-xl floating-star"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <div class="absolute top-1/3 right-1/4 text-pink-400/50 text-2xl floating-star" style="animation-delay: 2s;"><i class="fa-solid fa-star"></i></div>
+        <div class="absolute bottom-1/4 right-1/3 text-amber-300/40 text-lg floating-star" style="animation-delay: 4s;"><i class="fa-solid fa-moon"></i></div>
+
+        <div class="max-w-4xl w-full text-center z-10">
+            <!-- Police Nursing Badge/Header -->
+            <div class="inline-flex items-center space-x-2 bg-purple-950/80 border border-purple-500/30 px-4 py-2 rounded-full mb-6 shadow-[0_0_15px_rgba(168,85,247,0.2)]">
+                <span class="sparkle text-pink-400 text-xs">✨</span>
+                <span class="text-xs font-semibold text-purple-200 tracking-wider">POLICE NURSING COLLEGE</span>
+                <span class="sparkle text-pink-400 text-xs">✨</span>
+            </div>
+
+            <!-- Title in Dreamy Fairy Land font style -->
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight mb-4 text-white leading-tight">
+                ขอเชิญร่วมงานรับเถา <br>
+                <span class="gradient-text glow-text font-serif">Dreamy Fairy Land</span>
+            </h1>
+
+            <!-- Poetry Highlight -->
+            <div class="max-w-xl mx-auto my-6 px-6 py-4 rounded-2xl bg-purple-950/40 border border-pink-500/10 shadow-[inset_0_0_15px_rgba(236,72,153,0.1)] relative z-10">
+                <p class="text-lg md:text-2xl text-amber-200 font-medium leading-relaxed glow-text font-handwriting">
+                     "เปิดประตูสู่แดนฝันอันแสนไกล<br>
+                     พี่น้องร่วมเกี่ยวใจเดินไปด้วยกัน"
+                </p>
+            </div>
+
+            <!-- Slogan from PDF -->
+            <p class="text-sm md:text-base text-purple-300 max-w-2xl mx-auto mb-2 tracking-wide italic">
+                "ป่าแห่งนี้อาจกว้างและยิ่งใหญ่ แต่พี่น้องจะเดินไปด้วยกัน"
+            </p>
+            <p class="text-xs text-pink-400/80 uppercase tracking-widest mb-10">สายสัมพันธ์สุดอบอุ่นแห่งสายเถา ปีการศึกษา 2569</p>
+
+            <!-- Card Invitation -->
+            <div class="glass-card max-w-2xl mx-auto p-6 md:p-10 rounded-3xl shadow-2xl border border-purple-500/20 mb-10 relative overflow-hidden">
+                <!-- Glowing corner lights -->
+                <div class="absolute -top-12 -left-12 w-24 h-24 bg-pink-500/20 rounded-full blur-xl"></div>
+                
+                <h2 class="text-xl md:text-2xl font-bold text-amber-200 mb-2 glow-text">
+                    <i class="fa-solid fa-moon mr-2 text-amber-300"></i> วันศุกร์ที่ 14 สิงหาคม 2569
+                </h2>
+                <p class="text-purple-300 text-sm mb-4">ณ ห้องประชุมชัยจินดา ชั้น 20 อาคารมหาภูมิพลราชานุสรณ์ 88 พรรษา โรงพยาบาลตำรวจ</p>
+                <p class="text-pink-300/80 text-xs italic mb-8">เริ่มลงทะเบียนเข้าสู่งานตั้งแต่เวลา 17.30 น.</p>
+                
+                <!-- Countdown to Magic -->
+                <div class="grid grid-cols-4 gap-3 md:gap-5 text-center">
+                    <div class="glass-card-light p-3.5 rounded-2xl border border-purple-500/10">
+                        <span id="days" class="block text-2xl md:text-4xl font-extrabold text-purple-200">00</span>
+                        <span class="text-[10px] text-purple-400 font-semibold uppercase tracking-wider">วัน</span>
+                    </div>
+                    <div class="glass-card-light p-3.5 rounded-2xl border border-purple-500/10">
+                        <span id="hours" class="block text-2xl md:text-4xl font-extrabold text-pink-300">00</span>
+                        <span class="text-[10px] text-purple-400 font-semibold uppercase tracking-wider">ชั่วโมง</span>
+                    </div>
+                    <div class="glass-card-light p-3.5 rounded-2xl border border-purple-500/10">
+                        <span id="minutes" class="block text-2xl md:text-4xl font-extrabold text-indigo-300">00</span>
+                        <span class="text-[10px] text-purple-400 font-semibold uppercase tracking-wider">นาที</span>
+                    </div>
+                    <div class="glass-card-light p-3.5 rounded-2xl border border-purple-500/10">
+                        <span id="seconds" class="block text-2xl md:text-4xl font-extrabold text-rose-300">00</span>
+                        <span class="text-[10px] text-purple-400 font-semibold uppercase tracking-wider">วินาที</span>
+                    </div>
+                </div>
+
+                <!-- Formal Apology -->
+                <p class="text-[11px] text-slate-400 italic mt-8 border-t border-purple-900/40 pt-4">
+                    " ขออภัยหากมิได้มาเรียนเชิญด้วยตนเอง "
+                </p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 relative z-10">
+                <a href="#wishes" class="gradient-btn text-white w-full sm:w-auto px-10 py-4 rounded-2xl font-bold tracking-wide shadow-lg text-center">
+                    <i class="fa-solid fa-wand-magic-sparkles mr-2"></i> บอร์ดฝากมนตรา (Fairy Wish Board)
+                </a>
+                <a href="#details" class="glass-card text-purple-200 hover:text-white w-full sm:w-auto px-10 py-4 rounded-2xl font-semibold border border-purple-500/30 text-center transition-all">
+                    ดูสถานที่จัดงาน & แผนที่
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section id="details" class="py-24 px-4 bg-slate-950/40 border-t border-purple-950/40 relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-3xl filter drop-shadow-[0_0_8px_rgba(251,191,36,0.8)]">📍</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 glow-text">ข้อมูลสถานที่จัดงาน</h2>
+                <div class="w-24 h-1 gradient-btn mx-auto rounded-full"></div>
+                <p class="text-purple-300 mt-4 max-w-md mx-auto text-sm">รายละเอียดเวลาและการเดินทางไปร่วมงานโครงการต้อนรับน้องใหม่</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-4xl mx-auto">
+                <!-- Card 1: Time & Date -->
+                <div class="glass-card p-8 rounded-3xl border border-purple-500/20 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-purple-900/40 flex items-center justify-center text-purple-300 text-xl mb-6 border border-purple-500/30">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">วันและเวลาสังสรรค์</h3>
+                        <p class="text-purple-200 mb-2 font-semibold text-sm">วันศุกร์ที่ 14 สิงหาคม พ.ศ. 2569</p>
+                        <p class="text-purple-400 text-xs leading-relaxed">เริ่มต้นลงทะเบียนรับสัญญลักษณ์เวทมนตร์และของที่ระลึกหน้าห้องชัยจินดาได้ตั้งแต่เวลา 17.30 น. เป็นต้นไป</p>
+                    </div>
+                    <div class="mt-6 pt-6 border-t border-purple-900/30">
+                        <span class="text-[10px] text-pink-300 font-bold bg-pink-900/40 px-3 py-1 rounded-full">
+                            ✨ ดินแดนรั้วชวนชม
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Venue -->
+                <div class="glass-card p-8 rounded-3xl border border-purple-500/20 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-900/40 flex items-center justify-center text-indigo-300 text-xl mb-6 border border-indigo-500/30">
+                            <i class="fa-solid fa-hospital"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">สถานที่จัดพิธี</h3>
+                        <p class="text-purple-200 mb-2 font-semibold text-sm">ห้องประชุมชัยจินดา ชั้น 20</p>
+                        <p class="text-purple-400 text-xs leading-relaxed">อาคารมหาภูมิพลราชานุสรณ์ 88 พรรษา โรงพยาบาลตำรวจ (กรุงเทพฯ)</p>
+                    </div>
+                    <div class="mt-6 pt-6 border-t border-purple-900/30">
+                        <a href="https://maps.google.com/?q=โรงพยาบาลตำรวจ" target="_blank" class="text-xs text-amber-200 font-bold hover:underline">
+                            <i class="fa-solid fa-diamond-turn-right mr-1"></i> แผนที่ Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Simulated Map Area inside Police Hospital -->
+            <div class="mt-12 bg-slate-900/60 rounded-3xl p-4 border border-purple-900/20 relative overflow-hidden max-w-4xl mx-auto">
+                <div class="relative w-full h-80 rounded-2xl overflow-hidden bg-slate-950 flex flex-col items-center justify-center text-center">
+                    <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#c084fc_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                    <div class="z-10 p-6 max-w-md">
+                        <i class="fa-solid fa-map-pin text-5xl text-purple-400 mb-4 animate-bounce"></i>
+                        <h4 class="font-bold text-lg text-white mb-2">หอประชุมใหญ่ ชัยจินดา ชั้น 20</h4>
+                        <p class="text-xs text-purple-300 mb-4">เมื่อถึงอาคารมหาภูมิพลราชานุสรณ์ 88 พรรษา สามารถโดยสารลิฟต์ขึ้นสู่ชั้น 20 ไปยังห้องประชุมชัยจินดาได้โดยสะดวก จะมีเจ้าหน้าที่คอยอำนวยการต้อนรับทุกท่านครับ</p>
+                        <span class="inline-block bg-purple-950/80 text-pink-300 px-4 py-2 rounded-full text-xs font-semibold shadow border border-purple-500/30">
+                            🚩 ประตูเปิดรับรายงานตัวพร้อมกัน เวลา 17.30 น. เป็นต้นไป
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section (โต๊ะจีนธีมเวทมนตร์ดีไซน์เรียบหรูไม่มีรูปภาพประกอบ) -->
+    <section id="menu" class="py-24 px-4 bg-slate-950/40 border-t border-purple-950/40 relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-3xl filter drop-shadow-[0_0_8px_rgba(236,72,153,0.8)]">🍽️</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 glow-text">สำรับเสวยแดนฝัน (Magical Banquet Menu)</h2>
+                <div class="w-24 h-1 gradient-btn mx-auto rounded-full mb-4"></div>
+                <p class="text-purple-300 max-w-xl mx-auto text-sm">เมนูโต๊ะจีนเลิศรสที่เตรียมไว้ต้อนรับพี่ๆ ทุกท่าน ณ ดินแดนเทพนิยาย</p>
+            </div>
+
+            <!-- Chinese Banquet Dishes Grid without images -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Course 1 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">01</span>
+                    <div>
+                        <div class="w-12 h-12 bg-purple-900/50 rounded-2xl flex items-center justify-center text-2xl text-purple-300 mb-4 border border-purple-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🌾
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">ข้าวเกรียบสวรรค์ร่ายมนตร์</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">ข้าวเกรียบพรีเมียมกรุบกรอบ ของทานเล่นทักทายระหว่างรอเริ่มงานเสวนา</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #อาหารว่างเรียกน้ำย่อย
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">02</span>
+                    <div>
+                        <div class="w-12 h-12 bg-pink-900/50 rounded-2xl flex items-center justify-center text-2xl text-pink-300 mb-4 border border-pink-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🍡
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">ออเดิร์ฟสี่เทพนิยาย</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">การรวมตัวรสชาติกลมกล่อมของ ปูอัดเกรดพรีเมียม ไข่เยี่ยวม้า ถั่วทอดมัน และไส้กรอกเลิศรส</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #ออเดิร์ฟเรียกน้ำย่อย
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">03</span>
+                    <div>
+                        <div class="w-12 h-12 bg-indigo-900/50 rounded-2xl flex items-center justify-center text-2xl text-indigo-300 mb-4 border border-indigo-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🥣
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">กระเพาะปลาทองทอแสง</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">กระเพาะปลาน้ำแดงเข้มข้น ร้อนระอุ โรยด้วยเนื้อไก่ฉีก นุ่มลิ้นละมุนใจ</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #กระเพาะปลาน้ำแดงไก่ฉีก
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">04</span>
+                    <div>
+                        <div class="w-12 h-12 bg-rose-900/50 rounded-2xl flex items-center justify-center text-2xl text-rose-300 mb-4 border border-rose-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🍗
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">ไก่นึ่งซีอิ๊วสูตรลับคนธรรพ์</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">ไก่นึ่งเนื้อนุ่มฉ่ำน้ำซีอิ๊วสูตรเด็ด อัดแน่นด้วยกลิ่นอายสมุนไพรและหอมกรุ่น</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #ไก่นึ่งซีอิ๊วรสกลมกล่อม
+                    </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">05</span>
+                    <div>
+                        <div class="w-12 h-12 bg-amber-900/50 rounded-2xl flex items-center justify-center text-2xl text-amber-300 mb-4 border border-amber-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🐟
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">ปลาทับทิมนึ่งมะนาววารีมนตรา</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">ปลาทับทิมสดใหม่เนื้อหวาน นึ่งราดซอสมะนาวรสเปรี้ยวเผ็ดจี๊ดสะใจ</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #ปลาทับทิมนึ่งมะนาว
+                    </div>
+                </div>
+
+                <!-- Course 6 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">06</span>
+                    <div>
+                        <div class="w-12 h-12 bg-purple-900/50 rounded-2xl flex items-center justify-center text-2xl text-purple-300 mb-4 border border-purple-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🍲
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">ต้มยำเนื้อปลาน้ำข้นอัคนีเริงระบำ</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">ต้มยำเนื้อปลาชิ้นโตในน้ำซุปน้ำข้น รสชาติแซ่บเข้มข้นถึงใจ เสิร์ฟร้อนๆ ซดคล่องคอ</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #ต้มยำเนื้อปลาน้ำข้น
+                    </div>
+                </div>
+
+                <!-- Course 7 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">07</span>
+                    <div>
+                        <div class="w-12 h-12 bg-pink-900/50 rounded-2xl flex items-center justify-center text-2xl text-pink-300 mb-4 border border-pink-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🍚
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">ข้าวผัดกุนเชียงมณีชมพู</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">ข้าวผัดไข่เม็ดร่วนสีสวย ผัดคลุกเคล้ากับกุนเชียงหวานหอมมันอย่างลงตัว</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #ข้าวผัดกุนเชียง
+                    </div>
+                </div>
+
+                <!-- Course 8 -->
+                <div class="glass-card p-6 rounded-2xl border border-purple-500/20 hover:border-pink-500/40 transition-all flex flex-col justify-between relative overflow-hidden min-h-[200px] group">
+                    <span class="absolute top-2 right-3 text-xs font-bold text-purple-500/40">08</span>
+                    <div>
+                        <div class="w-12 h-12 bg-indigo-900/50 rounded-2xl flex items-center justify-center text-2xl text-indigo-300 mb-4 border border-indigo-500/30 group-hover:scale-110 transition-transform duration-300">
+                            🍧
+                        </div>
+                        <h4 class="font-bold text-white text-base mb-1">เงาะกระป๋องเกล็ดหิมะธาราเย็น</h4>
+                        <p class="text-purple-400 text-xs mt-1 leading-relaxed">ของหวานปิดท้ายมื้อสุดพิเศษ เงาะกระป๋องหวานฉ่ำในน้ำเชื่อม เสิร์ฟพร้อมน้ำแข็งเย็นชื่นใจ</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-950/40 text-[10px] text-pink-400 font-semibold tracking-wider">
+                        #เงาะกระป๋องของหวาน
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section (Official Timeline) -->
+    <section id="schedule" class="py-24 px-4 bg-slate-950/20 border-t border-purple-950/40 relative">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-3xl filter drop-shadow-[0_0_8px_rgba(168,85,247,0.8)]">🔮</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 glow-text">กำหนดการร่ายมนตร์สะกด</h2>
+                <div class="w-24 h-1 gradient-btn mx-auto rounded-full mb-2"></div>
+                <p class="text-purple-400 tracking-widest text-xs uppercase font-semibold mb-2">ต้อนรับน้องใหม่สู่รั้วชวนชม</p>
+                <p class="text-purple-300 text-sm max-w-lg mx-auto">โครงการต้อนรับสมาชิกร่วมสายใย ณ ห้องประชุมชัยจินดา ชั้น 20</p>
+            </div>
+
+            <!-- Timeline Elements from Official PDF (Excluding 16:00 Assembly) -->
+            <div class="relative border-l-2 border-purple-900/60 ml-4 md:ml-32 space-y-12">
+                
+                <!-- 17.30 น. -->
+                <div class="relative">
+                    <div class="absolute -left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-purple-500 border-4 border-slate-950"></div>
+                    <div class="md:absolute md:-left-32 md:top-0 md:text-right md:w-24">
+                        <span class="font-bold text-purple-400 text-lg">17:30 น.</span>
+                    </div>
+                    <div class="ml-6 glass-card p-6 rounded-2xl border border-purple-500/10">
+                        <span class="text-[10px] font-bold text-purple-400 uppercase tracking-widest">ความพร้อมร่วมพิธี</span>
+                        <h4 class="font-bold text-base md:text-lg text-purple-200 mt-1 mb-2">พร้อมเพรียง ณ ห้องประชุมชัยจินดา</h4>
+                        <p class="text-purple-400 text-xs md:text-sm leading-relaxed">ผู้เข้าร่วมงาน คณาจารย์ และพี่ๆ พร้อมกัน ณ ห้องประชุมชัยจินดา โดยนักศึกษาพยาบาลตำรวจชั้นปีที่ 2 ทำหน้าที่ร่วมเชิญอาจารย์เข้าสู่ห้องพิธี</p>
+                    </div>
+                </div>
+
+                <!-- 18.00 น. -->
+                <div class="relative">
+                    <div class="absolute -left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-indigo-500 border-4 border-slate-950"></div>
+                    <div class="md:absolute md:-left-32 md:top-0 md:text-right md:w-24">
+                        <span class="font-bold text-indigo-400 text-lg">18:00 น.</span>
+                    </div>
+                    <div class="ml-6 glass-card p-6 rounded-2xl border border-purple-500/10">
+                        <span class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest">เปิดม่านแสนฝัน</span>
+                        <h4 class="font-bold text-base md:text-lg text-purple-200 mt-1 mb-2">พิธีกรกล่าวต้อนรับ & ประธานเปิดงาน</h4>
+                        <p class="text-purple-400 text-xs md:text-sm leading-relaxed">นักศึกษาพยาบาลตำรวจชั้นปีที่ 2 (รุ่น 53) รับหน้าที่พิธีกรกล่าวต้อนรับ แนะนำสถานที่ และเวลา 18.05 น. ประธานในพิธีกล่าวเปิดโครงการอย่างอบอุ่นเป็นทางการ</p>
+                    </div>
+                </div>
+
+                <!-- 18.15 - 19.30 น. -->
+                <div class="relative">
+                    <div class="absolute -left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-amber-500 border-4 border-slate-950"></div>
+                    <div class="md:absolute md:-left-32 md:top-0 md:text-right md:w-24">
+                        <span class="font-bold text-amber-400 text-lg">18:15 น.</span>
+                    </div>
+                    <div class="ml-6 glass-card p-6 rounded-2xl border border-purple-500/10">
+                        <span class="text-[10px] font-bold text-amber-400 uppercase tracking-widest">มหกรรมศิลปะและการแสดง</span>
+                        <h4 class="font-bold text-base md:text-lg text-purple-200 mt-1 mb-3">ช่วงการแสดงอันน่าอัศจรรย์จากใจพี่น้อง</h4>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs text-purple-300">
+                            <div class="bg-white/5 p-3 rounded-xl border border-purple-500/10">
+                                <span class="text-pink-400 font-bold block mb-1">18:30 น.</span> การแสดงโดย นักเรียนผู้ช่วยพยาบาลตำรวจ
+                            </div>
+                            <div class="bg-white/5 p-3 rounded-xl border border-purple-500/10">
+                                <span class="text-pink-400 font-bold block mb-1">18:40 น.</span> การแสดงโดย นศพต. ชั้นปีที่ 1 (น้องใหม่)
+                            </div>
+                            <div class="bg-white/5 p-3 rounded-xl border border-purple-500/10">
+                                <span class="text-pink-400 font-bold block mb-1">18:50 น.</span> การแสดงโดย นศพต. ชั้นปีที่ 2
+                            </div>
+                            <div class="bg-white/5 p-3 rounded-xl border border-purple-500/10">
+                                <span class="text-pink-400 font-bold block mb-1">19:00 น.</span> การแสดงโดย นศพต. ชั้นปีที่ 3
+                            </div>
+                            <div class="bg-white/5 p-3 rounded-xl border border-purple-500/10">
+                                <span class="text-pink-400 font-bold block mb-1">19:10 น.</span> การแสดงโดย นศพต. ชั้นปีที่ 4
+                            </div>
+                            <div class="bg-white/5 p-3 rounded-xl border border-purple-500/10">
+                                <span class="text-pink-400 font-bold block mb-1">19:20 น.</span> การแสดงโดย นศพต. ชาย (มนตราผู้พิทักษ์)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 19.30 น. -->
+                <div class="relative">
+                    <div class="absolute -left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-rose-500 border-4 border-slate-950"></div>
+                    <div class="md:absolute md:-left-32 md:top-0 md:text-right md:w-24">
+                        <span class="font-bold text-rose-400 text-lg">19:30 น.</span>
+                    </div>
+                    <div class="ml-6 glass-card p-6 rounded-2xl border border-purple-500/10">
+                        <span class="text-[10px] font-bold text-rose-400 uppercase tracking-widest">เกียรติยศแห่งมนตรา</span>
+                        <h4 class="font-bold text-base md:text-lg text-purple-200 mt-1 mb-2">พิธีมอบรางวัลแก่ผู้แสดง</h4>
+                        <p class="text-purple-400 text-xs md:text-sm leading-relaxed">พิธีกรเชิญประธานในพิธีขึ้นมอบของรางวัลอันทรงเกียรติและกล่าวชื่นชมนักแสดงจากกลุ่มต่างๆ ที่ร่วมรังสรรค์ความประทับใจ</p>
+                    </div>
+                </div>
+
+                <!-- 19.50 - 20.00 น. -->
+                <div class="relative">
+                    <div class="absolute -left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-amber-600 border-4 border-slate-950"></div>
+                    <div class="md:absolute md:-left-32 md:top-0 md:text-right md:w-24">
+                        <span class="font-bold text-amber-500 text-lg">19:50 น.</span>
+                    </div>
+                    <div class="ml-6 glass-card p-6 rounded-2xl border border-purple-500/10">
+                        <span class="text-[10px] font-bold text-amber-500 uppercase tracking-widest">สิ้นสุดพิธีการ</span>
+                        <h4 class="font-bold text-base md:text-lg text-purple-200 mt-1 mb-2">พิธีปิดงานเสวย & ส่งมอบเวทีดนตรี</h4>
+                        <p class="text-purple-400 text-xs md:text-sm leading-relaxed">พิธีกรกล่าวปิดงานอย่างเป็นสุข ส่งเวทีต่อให้ชมรมดนตรีสากลร่วมบรรเลงเพลงขับกล่อม และตั้งแต่เวลา 20.00 น. เป็นต้นไป ดำเนินกิจกรรมใต้แสงจันทร์ตามอัธยาศัย</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory and Wish Board -->
+    <section id="wishes" class="py-24 px-4 bg-slate-950/40 border-t border-purple-950/40 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-3xl filter drop-shadow-[0_0_8px_rgba(236,72,153,0.8)]">💬</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 glow-text">บอร์ดฝากมนตรา (Fairy Wish Board)</h2>
+                <div class="w-24 h-1 gradient-btn mx-auto rounded-full"></div>
+                <p class="text-purple-300 mt-4 text-sm leading-relaxed">เขียนคำอวยพรหรือฝากข้อความประทับใจลงในบอร์ดเวทมนตร์ดวงดาวนี้ได้เลย</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left: Post input box -->
+                <div class="glass-card p-6 rounded-3xl border border-purple-500/20 h-fit">
+                    <h3 class="font-bold text-base text-purple-200 mb-4 flex items-center">
+                        <i class="fa-solid fa-feather mr-2 text-pink-400"></i> เขียนคำอวยพรใหม่
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <input type="text" id="posterName" placeholder="ชื่อเล่น / รหัสรุ่น (เช่น พี่น้ำพริก นศพต.52)" 
+                                   class="w-full bg-white/5 border border-purple-500/20 rounded-xl px-4 py-2.5 text-purple-100 focus:ring-2 focus:ring-pink-400 focus:border-transparent focus:outline-none text-sm transition-all">
+                        </div>
+                        <div>
+                            <textarea id="posterMessage" rows="4" placeholder="ร่ายคำอวยพรอันแสนอบอุ่นแด่น้องๆ ทุกคนตรงนี้..." 
+                                      class="w-full bg-white/5 border border-purple-500/20 rounded-xl px-4 py-2.5 text-purple-100 focus:ring-2 focus:ring-pink-400 focus:border-transparent focus:outline-none text-sm transition-all"></textarea>
+                        </div>
+                        <button onclick="postToWall()" class="gradient-btn text-white w-full py-3 rounded-xl font-bold text-sm tracking-wide shadow-md">
+                            <i class="fa-solid fa-star mr-1"></i> ปักหมุดคำอวยพรดวงดาว
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right: Wishes Grid -->
+                <div class="lg:col-span-2">
+                    <div id="wallPosts" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Loaded Dynamic Wishes -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-purple-400/80 py-12 px-4 border-t border-purple-950/50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <span class="text-2xl filter drop-shadow-[0_0_8px_rgba(168,85,247,0.8)]">🧚‍♀️</span>
+                <span class="font-extrabold text-white text-base ml-1 tracking-wider">POLICE NURSING COLLEGE</span>
+                <p class="text-xs text-purple-400/60 mt-2 font-handwriting">"ป่าแห่งนี้อาจกว้างและยิ่งใหญ่ แต่พี่น้องจะเดินไปด้วยกัน"</p>
+            </div>
+            <div class="flex gap-6 text-xs uppercase tracking-wider">
+                <a href="#welcome" class="hover:text-pink-400 transition-colors">หน้าแรก</a>
+                <a href="#schedule" class="hover:text-pink-400 transition-colors">กำหนดการ</a>
+            </div>
+        </div>
+        <div class="text-center text-[10px] text-purple-500/60 mt-8 pt-8 border-t border-purple-950/40">
+            &copy; 2026 การ์ดเชิญและลงทะเบียนรับเถาออนไลน์ ประจำปีการศึกษา 2569 วิทยาลัยพยาบาลตำรวจ. สงวนลิขสิทธิ์ความทรงจำอันงดงาม.
+        </div>
+    </footer>
+
+    <!-- Custom Modal for Alerts -->
+    <div id="customModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 hidden">
+        <div class="glass-card rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl border border-purple-500/40 transform transition-all">
+            <div id="modalIcon" class="w-16 h-16 bg-purple-950 border border-purple-500/30 rounded-full flex items-center justify-center text-pink-400 text-2xl mx-auto mb-4">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 id="modalTitle" class="text-lg font-bold text-white mb-2 glow-text">สำเร็จ!</h3>
+            <p id="modalMessage" class="text-xs text-purple-300 mb-6">ดำเนินการร่ายเวทมนตร์เสร็จสิ้น</p>
+            <button onclick="closeModal()" class="gradient-btn text-white px-8 py-2.5 rounded-xl font-bold text-xs w-full">
+                ปิดหน้าต่างวิเศษ
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript logic -->
+    <script>
+        // TARGET DATE: August 14, 2026 at 18:00 (14 สิงหาคม 2569 เวลา 18.00 น.)
+        const targetDate = new Date("August 14, 2026 18:00:00").getTime();
+
+        // Update the countdown every 1 second
+        const countdownInterval = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            // Time calculations for days, hours, minutes and seconds
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Display the result
+            document.getElementById("days").innerHTML = String(days).padStart(2, '0');
+            document.getElementById("hours").innerHTML = String(hours).padStart(2, '0');
+            document.getElementById("minutes").innerHTML = String(minutes).padStart(2, '0');
+            document.getElementById("seconds").innerHTML = String(seconds).padStart(2, '0');
+
+            // If the countdown is finished
+            if (distance < 0) {
+                clearInterval(countdownInterval);
+                document.getElementById("days").innerHTML = "00";
+                document.getElementById("hours").innerHTML = "00";
+                document.getElementById("minutes").innerHTML = "00";
+                document.getElementById("seconds").innerHTML = "00";
+            }
+        }, 1000);
+
+        // Memory wall data
+        let wallData = [
+            { name: "อาจารย์กษิดิศ พิเศษศิลป์", text: "ยินดีกับพวกเราทุกคนที่จะได้ต้อนรับรุ่นน้องวิชาชีพพยาบาลคนใหม่สี่สหาย ขอให้มีค่ำคืนที่อบอุ่นและสร้างความประทับใจร่วมกันครับ", time: "5 นาทีที่แล้ว" },
+            { name: "พี่เมย์ นศพต. รุ่นที่ 50 (เถา 12)", text: "ยินดีต้อนรับน้องๆ ทุกคนเข้าสู่ป่าเวทมนตร์อันยิ่งใหญ่นี้นะคะ ป่าแห่งนี้กว้างใหญ่แต่พวกเราพี่น้องจะจูงมือกันเดินไปอย่างมั่นคงเสมอ เจอกันวันงานน้าา ✨", time: "15 นาทีที่แล้ว" },
+            { name: "พี่เจน นรผ. รุ่นที่ 55 (เถา B)", text: "กรี๊ด! ดีใจกับน้องใหม่ทั้ง 6 คนด้วยค่าา สายเรามีความอบอุ่นและอาหารอร่อยเพียบแน่นอน 🍕🍰 ธีมเริ่ดมาก!", time: "1 ชั่วโมงที่แล้ว" },
+            { name: "พี่รหัสเถา 24", text: "ยินดีต้อนรับน้องไก่ น้องไข่ น้องงู น้องนกฮูก น้องผึ้ง น้องปลา ทุกคนอย่างเป็นทางการครับ เจอกันที่ห้องประชุมชัยจินดา ครับผม!", time: "3 ชั่วโมงที่แล้ว" }
+        ];
+
+        function renderWall() {
+            const wallDiv = document.getElementById("wallPosts");
+            wallDiv.innerHTML = "";
+
+            wallData.forEach(post => {
+                const postHtml = `
+                    <div class="glass-card-light p-5 rounded-2xl border border-purple-500/10 shadow-sm relative hover:shadow-md hover:border-purple-500/20 transition-all">
+                        <div class="flex justify-between items-start mb-3">
+                            <h4 class="font-bold text-purple-200 text-xs md:text-sm">${post.name}</h4>
+                            <span class="text-[9px] text-purple-400 font-medium">${post.time}</span>
+                        </div>
+                        <p class="text-purple-300 text-xs md:text-sm font-handwriting leading-relaxed">${post.text}</p>
+                    </div>
+                `;
+                wallDiv.innerHTML += postHtml;
+            });
+        }
+
+        function postToWall() {
+            const name = document.getElementById("posterName").value.trim();
+            const text = document.getElementById("posterMessage").value.trim();
+
+            if (!name || !text) {
+                showAlert("กรุณากรอกทั้งชื่อรุ่น/ตำแหน่ง และข้อความของเวทมนตร์อวยพรก่อนส่งสารด้วยนะครับ", "warning");
+                return;
+            }
+
+            // Add to data
+            wallData.unshift({
+                name: name,
+                text: text,
+                time: "เมื่อสักครู่"
+            });
+
+            // Re-render
+            renderWall();
+
+            // Clear inputs
+            document.getElementById("posterName").value = "";
+            document.getElementById("posterMessage").value = "";
+
+            showAlert("สารอวยพรรูปดวงดาว ถูกส่งไปส่องแสงประกายบนบอร์ดเรียบร้อยแล้วค่ะ! ✨🧚‍♀️", "success");
+        }
+
+        // Custom Modal helper
+        function showAlert(msg, type = "success") {
+            const modal = document.getElementById("customModal");
+            const title = document.getElementById("modalTitle");
+            const message = document.getElementById("modalMessage");
+            const icon = document.getElementById("modalIcon");
+
+            if (type === "success") {
+                title.innerText = "ส่งสารเวทมนตร์สำเร็จ!";
+                title.className = "text-lg font-bold text-pink-300 mb-2 glow-text";
+                icon.className = "w-16 h-16 bg-purple-950 border border-pink-500/30 rounded-full flex items-center justify-center text-pink-400 text-2xl mx-auto mb-4";
+                icon.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles animate-pulse"></i>`;
+            } else if (type === "warning") {
+                title.innerText = "มนตราติดขัด";
+                title.className = "text-lg font-bold text-amber-300 mb-2 glow-text";
+                icon.className = "w-16 h-16 bg-slate-900 border border-amber-500/30 rounded-full flex items-center justify-center text-amber-400 text-2xl mx-auto mb-4";
+                icon.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i>`;
+            }
+
+            message.innerHTML = msg;
+            modal.classList.remove("hidden");
+        }
+
+        function closeModal() {
+            document.getElementById("customModal").classList.add("hidden");
+        }
+
+        // Initial setup on load
+        window.onload = function() {
+            renderWall();
+        };
+    </script>
+</body>
+</html>
